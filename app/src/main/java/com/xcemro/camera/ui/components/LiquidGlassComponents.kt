@@ -115,7 +115,7 @@ fun LiquidGlassSurface(
                 .matchParentSize()
                 .then(
                     if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
-                        Modifier.blur(18.dp)
+                        Modifier.blur(10.dp)
                     } else {
                         Modifier
                     }
@@ -328,7 +328,7 @@ fun LiquidGlassShutterButton(
         targetValue = when {
             isRecording -> 28.dp
             isPressed || isCapturingPhoto -> 54.dp
-            else -> 60.dp
+            else -> 52.dp
         },
         animationSpec = spring(
             dampingRatio = Spring.DampingRatioMediumBouncy,
@@ -365,7 +365,7 @@ fun LiquidGlassShutterButton(
 
     Box(
         modifier = modifier
-            .size(84.dp)
+            .size(76.dp)
             .graphicsLayer {
                 scaleX = outerScale
                 scaleY = outerScale
@@ -487,7 +487,7 @@ fun ModeSwitcherBar(
                                 onSelectMode(mode)
                             }
                         }
-                        .padding(horizontal = 18.dp, vertical = 8.dp),
+                        .padding(horizontal = 12.dp, vertical = 7.dp),
                     contentAlignment = Alignment.Center
                 ) {
                     Text(
