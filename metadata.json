@@ -1,0 +1,6 @@
+{
+  "name": "XCEMRO",
+  "description": "XCEMRO native Android camera application built with Kotlin, Jetpack Compose, CameraX, and Camera2 API featuring Liquid Glass Black design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

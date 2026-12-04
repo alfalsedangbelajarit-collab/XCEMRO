@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">XCEMRO</string>
+    <string name="permission_title">Akses Kamera Dibutuhkan</string>
+    <string name="permission_subtitle">XCEMRO membutuhkan akses kamera dan mikrofon untuk pratinjau langsung, pemotretan foto, perekaman video, serta penyimpanan ke galeri Android.</string>
+    <string name="grant_access">Izinkan Akses</string>
+    <string name="open_settings">Buka Pengaturan</string>
+</resources>
